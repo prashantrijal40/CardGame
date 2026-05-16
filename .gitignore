@@ -1,0 +1,7 @@
+.DS_Store
+.dotnet_home/
+.local/
+bin/
+obj/
+CardGame.csproj
+game_log.txt
